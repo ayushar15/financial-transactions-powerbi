@@ -7,7 +7,23 @@ A multi-page Power BI report analyzing **1.05M card transactions** from **2,000 
 ---
 
 ## 🖼️ Dashboard preview
-_Screenshots coming soon._
+**1. Spending by age group and card brand**
+![Spending by age group and card brand](images/rep1-spending-by-age-and-brand.png)
+
+**2. Customer geography by gender**
+![Customer geography by gender](images/rep2-customer-geography-by-gender.png)
+
+**3. Credit risk: score band vs limit and spending**
+![Credit risk dashboard](images/rep3-credit-risk.png)
+
+**4. Spending by business area and top merchant cities**
+![Business areas and merchant cities](images/rep4-business-areas-and-merchant-cities.png)
+
+**5. Customer financial health profile**
+![Customer financial health profile](images/rep5-financial-health-profile.png)
+
+**6. Transaction failure analysis**
+![Transaction failure analysis](images/rep6-transaction-failure-analysis.png)
 
 ## ❓ Business questions & key findings
 
